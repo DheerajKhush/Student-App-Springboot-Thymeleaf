@@ -91,7 +91,7 @@ CREATE TABLE `student` (
 
 LOCK TABLES `student` WRITE;
 /*!40000 ALTER TABLE `student` DISABLE KEYS */;
-INSERT INTO `student` VALUES ('b17d37c8-d9d9-47d5-bd4f-7de324d53998','Agra India','Dheeraj','9634561794','1900');
+INSERT INTO `student` VALUES ('b17d37c8-d9d9-47d5-bd4f-7de324d53998','Sample City','Test Student','0000000000','S-001');
 /*!40000 ALTER TABLE `student` ENABLE KEYS */;
 UNLOCK TABLES;
 

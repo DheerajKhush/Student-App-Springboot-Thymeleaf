@@ -30,7 +30,7 @@ class StudentCrudTests {
         student.setRollno(STUDENT_ROLL_NO);
         student.setAddress("New Malviya nagar, Jaipur");
         student.setName("Abraim sufi");
-        student.setPhone("9100090092");
+        student.setPhone("0000000001");
         studentService.addStudent(student);
         assertNotNull(studentService.findStudentByRollno(STUDENT_ROLL_NO));
     }
@@ -38,7 +38,7 @@ class StudentCrudTests {
     @Test
     @Order(2)
     void updateStudentPhone() {
-        String newPhoneno = "9100190010";
+        String newPhoneno = "0000000002";
         StudentDto studentDto = new StudentDto();
         studentDto.setRollno(STUDENT_ROLL_NO);
         studentDto.setPhone(newPhoneno);
