@@ -13,7 +13,7 @@
 
 </div>
 
-> Screenshot: _placeholder - add dashboard and course-list captures here (`docs/dashboard.png`)._
+<!-- > Screenshot: _placeholder - add dashboard and course-list captures here (`docs/dashboard.png`)._ -->
 
 ## Why this project
 
