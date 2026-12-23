@@ -1,6 +1,6 @@
 <div align="center">
 
-# Student Management Dashboard
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:6C5CE7&height=170&section=header&text=Student%20Dashboard&fontColor=ffffff&fontSize=44&desc=Spring%20Security%2C%20OAuth2%20and%20JPA%20in%20a%20Thymeleaf%20admin%20app&descAlignY=65" alt="Student Dashboard" />
 
 **A server-rendered admin dashboard for students, teachers and courses, with Google OAuth2 and role-based access, built on Spring Boot and Thymeleaf.**
 
@@ -40,6 +40,7 @@ A compact reference for the data modelling and security pieces most business app
 ## Architecture
 
 ```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#6C5CE7','primaryTextColor':'#fff','lineColor':'#6C5CE7'}}}%%
 flowchart LR
   B[Browser] --> SEC{Spring Security<br/>form login or Google OAuth2}
   SEC --> C[Controllers<br/>student, teachers, course, users]
